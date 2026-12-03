@@ -2,6 +2,10 @@
 
 A browser-based generative art engine with no backend. It turns real time-series data (BTC/USDT daily candles or daily weather) into **deterministic** Perlin-noise flow fields. It draws live on an HTML5 Canvas and exports plotter-ready **SVG**.
 
+[![Flow field rendered from the synthetic Bull Run scenario](docs/screenshot.jpg)](https://cihanserc.github.io/data-flow-field/)
+
+<sub>Synthetic Bull Run · seed 1 · noise scale 0.0079 · turbulence 3.40 · 2526 particles · 2000 frames. Click the image to open the live demo.</sub>
+
 > Same data + same parameters → the same image, every time. No `Math.random()`: all randomness comes from a seeded Mulberry32 PRNG.
 
 ## Quick start
