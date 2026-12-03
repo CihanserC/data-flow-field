@@ -17,12 +17,7 @@ npm run build    # strict type-check + production build into dist/
 
 ### Deploying to GitHub Pages
 
-Pages serves the `gh-pages` branch. The build uses a relative `base` ([vite.config.ts](vite.config.ts)), so it works under the `/data-flow-field/` sub-path. To redeploy:
-
-```bash
-npm run build
-cd dist && touch .nojekyll && git init -b gh-pages && git add -A && git commit -m "Deploy"   && git push -f https://github.com/CihanserC/data-flow-field.git gh-pages && rm -rf .git
-```
+Every push to `main` runs [.github/workflows/deploy.yml](.github/workflows/deploy.yml): it installs dependencies, runs the tests, builds, and publishes `dist/` to GitHub Pages. You can also start it by hand from the Actions tab (**Run workflow**). The build uses a relative `base` ([vite.config.ts](vite.config.ts)), so it works under the `/data-flow-field/` sub-path.
 
 ## Mathematical model
 
